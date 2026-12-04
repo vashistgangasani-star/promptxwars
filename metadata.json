@@ -1,0 +1,8 @@
+{
+  "name": "NextStep",
+  "description": "From confusion to a clear career path — stage-aware student career guidance, roadmaps, project checklists, and opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
